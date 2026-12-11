@@ -57,6 +57,3 @@ AWS automatically created a public Elastic Load Balancer 🌐
 ✔ NGINX application deployed successfully
 ✔ Application exposed to internet using AWS LoadBalancer
 ✔ Public URL generated and accessible via browser
-
-👉 Application URL:
-(🔗 (http://a59a9153d779b417e9c22a81cb2a37a1-2113579924.ap-south-1.elb.amazonaws.com/)
